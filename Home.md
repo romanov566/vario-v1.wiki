@@ -1,0 +1,2 @@
+no gps
+no flarm
